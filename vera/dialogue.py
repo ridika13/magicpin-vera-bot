@@ -208,7 +208,7 @@ def join_cta(fact: str, cta: str) -> str:
     return f"{fact} {cta}".strip()
 
 
-# --- closing lines ----------------------------------------------------------
+# --- closing lines ---------------------------------------------------------
 
 CTA_LINES = {
     "en": {
