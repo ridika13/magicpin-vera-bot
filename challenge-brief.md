@@ -24,7 +24,7 @@ magicpin runs a marketing-assistant product called **Vera** that talks to mercha
 
 ## 3. About Vera (the product you're rebuilding)
 
-### What Vera does today
+### What Vera does today:
 - Talks to ~6,000-10,000 merchants per day over WhatsApp
 - Helps them improve their Google Business Profile (photos, hours, posts, reviews)
 - Runs marketing campaigns for them (festival, news, local events)
