@@ -180,7 +180,7 @@ Phase 1 should NOT require modifying any existing agent. The adapter reads from 
 
 ---
 
-## Appendix: file pointers for follow-up implementation
+## Appendix: file pointers for follow-up implementation:
 
 - `agents/vera/merchant_agent.py:402` — VeraMerchantAgent init
 - `agents/vera/merchant_agent.py:740` — `_prefetch_merchant_context` (the main load)
