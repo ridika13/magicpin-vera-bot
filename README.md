@@ -112,7 +112,7 @@ after a first scoring pass found and fixed five real defects. Details: `docs/EVA
 
 1. A curated per-category Hinglish phrase bank, so code-mix could extend past the ask safely.
 2. Ground-truth merchant reply distributions per trigger kind — the auto-reply/hostile/intent
-   patterns here are built from the brief's examples and are necessarily incomplete.
+   patterns here are built from the brief's examples and are necessarily incomplete
 3. A shipped, pre-computed `test_pairs.json`. The brief describes "30 specific pairs" but the
    dataset only ships a generator; `submission_gen.py` reproduces the same 30 from the fixed
    seed, though a committed copy would remove any doubt everyone is scored on one set.
