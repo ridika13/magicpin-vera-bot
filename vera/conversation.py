@@ -204,7 +204,7 @@ def respond(state: dict, merchant_message: str) -> dict:
                      f"Merchant asked about {intent}; answered from the {wanted[0]} facts already in "
                      f"context (no new claims) and kept a single low-friction CTA.")
 
-    # 8. non-committal acknowledgement -> advance with something new, or wind down
+    # 8. non-committal acknowledgement -> advance with something new, or wind-down
     state["nudges"] = state.get("nudges", 0) + 1
     nxt = take(state, ("numbers", "detail", "timing", "price"))
     if nxt is None or state["nudges"] > 3:
