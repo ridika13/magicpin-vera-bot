@@ -11,7 +11,7 @@ and a conversation state machine for multi-turn replies.
 trigger to see what Vera would send, then reply as the merchant (engaged / commits / auto-reply /
 off-topic / hard no) and watch it route. It drives the real `/v1/*` endpoints, so nothing there is
 mocked. `/docs` has the interactive API explorer; `/info` is the machine-readable card.
-Console-only helpers live under `/demo/*` and are outside the judged contract.
+Console-only helpers live under `/demo/*` and are outside judged contract.
 
 ## Run
 
