@@ -941,7 +941,7 @@ HANDLERS = {
     "trial_followup": h_trial_followup,
 }
 
-
+# Build the final message using the relevant trigger and merchant context.
 def compose(category: Optional[dict], merchant: dict, trigger: dict, customer: Optional[dict] = None) -> dict:
     kind = trigger.get("kind", "generic")
     # A customer-scoped trigger with no CustomerContext can't be written *to*
