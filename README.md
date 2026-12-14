@@ -10,7 +10,7 @@ and a conversation state machine for multi-turn replies.
 **Opening the URL in a browser gives an evaluator console** — load the sample dataset, pick any
 trigger to see what Vera would send, then reply as the merchant (engaged / commits / auto-reply /
 off-topic / hard no) and watch it route. It drives the real `/v1/*` endpoints, so nothing there is
-mocked. `/docs` has interactive API explorer; `/info` is the machine-readable card.
+mocked. `/docs` has interactive API explorer; `/info` is the machine-readable card
 Console-only helpers live under `/demo/*` and are outside judged contract.
 
 ## Run
