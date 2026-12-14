@@ -226,7 +226,7 @@ async def demo_compose(body: DemoComposeBody):
 
     composed = compose(category, merchant, trigger, customer)
 
-    # register real conversation state so the console's reply flow exercises the
+    # register real conversation state so the console's reply flow exercises 
     # same code path /v1/reply uses after a real /v1/tick send
     if body.conversation_id:
         conversations[body.conversation_id] = new_state(
